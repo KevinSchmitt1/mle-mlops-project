@@ -1,0 +1,32 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python -m src.train
+    deps:
+    - path: data/raw/
+      hash: md5
+      md5: 405c09311871367f3bda43462c15033c.dir
+      size: 1362429
+      nfiles: 3
+    - path: src/config.py
+      hash: md5
+      md5: d6fe9547fa5e3b15dd0a321f9460b517
+      size: 156
+    - path: src/data_loading.py
+      hash: md5
+      md5: 204862523c4483202b14dbe0c850eb9a
+      size: 867
+    - path: src/preprocessing.py
+      hash: md5
+      md5: 3771086364417780cdd322c06563bf83
+      size: 926
+    - path: src/train.py
+      hash: md5
+      md5: 90233a041adc3046a46a29940e248629
+      size: 3218
+    outs:
+    - path: mlruns/
+      hash: md5
+      md5: ba5451b2089604bbd1c2e87debba8db8.dir
+      size: 11825
+      nfiles: 32

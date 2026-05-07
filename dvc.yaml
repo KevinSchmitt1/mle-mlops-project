@@ -1,0 +1,11 @@
+stages:
+  train:
+    cmd: python -m src.train
+    deps:
+      - src/train.py
+      - src/preprocessing.py
+      - src/data_loading.py
+      - src/config.py
+      - data/raw/
+    outs:
+      - mlruns/
