@@ -19,6 +19,9 @@ on:
 jobs: 
   train:
     runs-on: ubuntu-latest
+    env:
+      MLFLOW_TRACKING_URI: ./mlruns
+      MLFLOW_EXPERIMENT_NAME: green-taxi-monitoring
     steps:
       - name: Check out repository
         uses: actions/checkout@v5
